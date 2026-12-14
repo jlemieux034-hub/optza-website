@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fundraising | OPTZA Group</title>
+<meta name="description" content="Family pizza nights and Domino's fundraiser cards for schools, teams and charities in Ottawa and Gatineau.">
+<link rel="alternate" hreflang="fr" href="fr/fundraising.html">
+<link rel="icon" href="img/favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="img/dominos.svg" alt="Domino's"><span>OPTZA Group</span></a>
+  <nav><a href="index.html">Home</a><a href="careers.html">Careers</a><a href="locations.html">Locations</a><a href="fundraising.html" aria-current="page">Fundraising</a><a href="events.html">Events</a><a href="book.html">Book Us</a><a class="lang" href="fr/fundraising.html" lang="fr" hreflang="fr">Français</a></nav>
+</header>
+<main>
+<section class="hero">
+  <h1>Raise money with us</h1>
+  <p>Over the years we've helped raise tens of thousands of dollars for schools, teams and charities in the region.</p>
+  <p class="actions"><a class="btn" href="#order">Order fundraiser cards</a> <a class="btn light" href="book.html">Plan a pizza night</a></p>
+</section>
+
+<h2>Family pizza nights</h2>
+<div class="grid three">
+  <div class="card"><h3>1. Pick a date</h3><p>Tell us your group and the evening you want.</p></div>
+  <div class="card"><h3>2. Share the flyer</h3><p>We make it with your name and date. Families order that night with the code on it.</p></div>
+  <div class="card"><h3>3. Get $5 an order</h3><p>$5 from every order with the code goes to your group.</p></div>
+</div>
+
+<h2>Flyer examples</h2>
+<div class="flyers">
+  <figure><img src="img/flyer-pizza-night-school.jpg" loading="lazy" alt="Family Pizza Night flyer made for a school"><figcaption>A past school pizza night</figcaption></figure>
+  <figure><img src="img/flyer-pizza-night-template.jpg" loading="lazy" alt="Pizza Night School Fundraiser flyer with space for your school and date"><figcaption>Yours, with your name and date</figcaption></figure>
+</div>
+<p class="small">Examples only. Prices, codes and participating stores can change.</p>
+
+<h2>Fundraiser cards</h2>
+<p>No set date and no food to handle. Your group sells a $10 card worth over $80 in savings, and it never expires.</p>
+<div class="grid two">
+  <img class="shot" src="img/card-front.jpg" loading="lazy" alt="Front of the fundraiser card">
+  <img class="shot" src="img/card-back.jpg" loading="lazy" alt="Back of the card: free medium pizza and five buy-one-get-one offers">
+</div>
+<div class="grid three">
+  <div class="card"><h3>On every card</h3><p>A free medium 1-topping carryout pizza, no purchase needed, plus five buy-one-get-one offers.</p></div>
+  <div class="card"><h3>The money</h3><p>Sell each card for $10. Pay us $2 a card plus HST. Minimum 100 cards.</p></div>
+  <div class="card"><h3>Where it works</h3><p><a href="https://locations.optzagroup.com" rel="noopener">See participating stores</a></p></div>
+</div>
+<table class="money">
+  <tr><th>Cards sold</th><th>You collect</th><th>You pay us (with HST)</th><th>You keep</th></tr>
+  <tr><td>100</td><td>$1,000</td><td>$226</td><td><b>$774</b></td></tr>
+  <tr><td>500</td><td>$5,000</td><td>$1,130</td><td><b>$3,870</b></td></tr>
+  <tr><td>1,000</td><td>$10,000</td><td>$2,260</td><td><b>$7,740</b></td></tr>
+</table>
+
+<h2 id="order">Order your cards</h2>
+<form class="card form" data-kind="order">
+<label><span>Group, school or team</span><input type="text" name="organization" maxlength="200" required ></label><label><span>Your name</span><input type="text" name="name" maxlength="200" required ></label><label><span>Email</span><input type="email" name="email" maxlength="200" required ></label><label><span>Phone</span><input type="tel" name="phone" maxlength="200" required ></label><label><span>Number of cards (100 minimum)</span><input type="number" name="cards" maxlength="200" required min="100" step="1"></label><label><span>Pick up at which store?</span><select name="store" required><option value="">Choose one</option><option value="Bank Street (464 Bank St)">Bank Street (464 Bank St)</option><option value="Wellington West (1096 Wellington St W)">Wellington West (1096 Wellington St W)</option><option value="Carling (3059 Carling Ave)">Carling (3059 Carling Ave)</option><option value="Aylmer (200 rue Principale)">Aylmer (200 rue Principale)</option><option value="Deliver to us (address in notes)">Deliver to us (address in notes)</option></select></label><label><span>When do you need them? <em>(optional)</em></span><input type="date" name="date" maxlength="200" ></label><label><span>Notes or delivery address <em>(optional)</em></span><textarea name="message" rows="4" maxlength="3000"></textarea></label>
+<label class="hp" aria-hidden="true">Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+<p class="small">Nothing to pay now. We will confirm your order and send an invoice, payable by e-transfer.</p>
+<button class="btn" type="submit">Send my order</button>
+<p class="status" role="status"></p>
+</form>
+</main>
+<footer>
+  <img src="img/dominos-on-blue.svg" alt="Domino's">
+  <p><b>OPTZA Group</b> · Domino's franchise owner in Ottawa and Gatineau</p>
+  <p><a href="index.html#contact">Contact us</a> · <a href="careers.html">Careers</a> · <a href="fundraising.html">Fundraising</a> · <a href="https://www.dominos.ca" rel="noopener">Order pizza at dominos.ca</a></p>
+  <p class="small">OPTZA Group is an independently owned and operated franchisee. Domino's and its marks belong to their owner.</p>
+</footer>
+<script src="config.js"></script>
+<script src="forms.js"></script>
+</body>
+</html>

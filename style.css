@@ -1,0 +1,71 @@
+/* Domino's Canada brand guide, Dec 2025: red #FF0000, blue #0090E2, dough #FEFAF6 */
+:root{--blue:#0090e2;--red:#ff0000;--navy:var(--blue);--ink:#14222b;--mut:#5a6a74;--bg:#fefaf6;--line:#efe4da}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--blue)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:14px max(18px,calc((100% - 980px)/2));background:#fff;border-bottom:4px solid var(--blue)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:800;font-size:17px;letter-spacing:.03em}
+.brand img{height:104px;width:auto;margin:-30px 0}
+.brand span{border-left:2px solid var(--line);padding-left:12px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.lang{border:2px solid var(--blue);color:var(--blue);padding:4px 11px;margin-left:6px}
+nav a{text-decoration:none;color:var(--ink);padding:6px 11px;border-radius:999px;font-weight:600;font-size:15px}
+nav a:hover{background:var(--bg)}
+nav a[aria-current=page]{background:var(--navy);color:#fff}
+main{max-width:1016px;margin:0 auto;padding:18px 18px 48px}
+.hero{background:var(--blue);color:#fff;border-radius:18px;padding:52px 28px;text-align:center}
+.hero a:not(.btn){color:#fff}
+.hero h1{text-transform:uppercase;font-weight:900;margin:0 auto 10px;font-size:clamp(28px,4.5vw,42px);line-height:1.15;max-width:680px}
+.hero p{margin:0 auto;max-width:560px;font-size:18px}
+.small-hero{padding:32px 22px;margin-bottom:20px}
+h2{text-transform:uppercase;margin:38px 0 12px;font-size:23px;color:var(--navy)}
+h3{margin:0 0 6px;font-size:18px;color:var(--navy)}
+.grid{display:grid;gap:14px}
+.three{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:16px}
+.stores{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.card p{margin:4px 0}
+.link{text-decoration:none;color:var(--ink)}
+.link:hover{border-color:var(--blue);box-shadow:0 4px 16px rgba(0,60,90,.1)}
+.muted,em{color:var(--mut)}
+em{font-style:normal;font-weight:400}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px!important}
+.hero .actions{justify-content:center;margin-top:24px!important}
+.btn{display:inline-block;background:var(--red);color:#fff;border:2px solid var(--red);border-radius:999px;padding:9px 18px;font:600 15px/1.2 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:default}
+.btn.light{background:#fff;border-color:#fff;color:var(--navy)}
+.btn.ghost{background:#fff;color:var(--blue);border-color:var(--blue)}
+.form{max-width:600px;margin:0 auto;display:grid;gap:14px}
+h2+p+.form{margin:0}
+label span{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+input,select,textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid #c5d0d6;border-radius:9px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid #9fd0e6;border-color:var(--blue)}
+.form .btn{justify-self:start;padding:12px 26px}
+.hp{position:absolute;left:-9999px}
+.status:empty{display:none}
+.status{padding:10px 12px;border-radius:9px;background:#eef6fa;font-weight:600}
+.status.ok{background:#e7f5ea;color:#1c5b2c}
+.status.bad{background:#fdecee;color:#8f1426}
+.small{font-size:13px;color:var(--mut)}
+.center{text-align:center;max-width:600px;margin:0 auto}
+.center-actions{justify-content:center}
+footer{background:var(--blue);color:#fff;text-align:center;padding:26px 18px;font-size:15px}
+footer a{color:#fff}
+footer .small{color:#fff}
+footer img{height:120px;width:auto;margin:-28px 0 -18px}
+footer p{margin:6px 0}
+@media(max-width:440px){.top{padding:12px 12px}nav{gap:0;width:100%;justify-content:space-between}.lang{margin-left:0}.brand img{height:88px;margin:-26px 0}nav a{padding:6px 7px;font-size:14px}}
+.cards{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:16px}
+.two{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:14px 0}
+.shot{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#fff}
+.flyers{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;justify-content:center}
+.flyers figure{margin:0;flex:1 1 280px;max-width:420px}
+.flyers img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+figcaption{font-size:14px;color:var(--mut);text-align:center;padding-top:6px}
+.money{width:100%;border-collapse:collapse;margin-top:14px;background:#fff;border-radius:12px;overflow:hidden;font-size:15px}
+.money th,.money td{padding:10px;text-align:right;border-bottom:1px solid var(--line)}
+.money th{background:var(--blue);color:#fff;font-size:13px}
+.money th:first-child,.money td:first-child{text-align:left}
+h2[id]{scroll-margin-top:12px}
+@media(max-width:900px){.top{justify-content:center}}
+@media(max-width:440px){nav{justify-content:center;column-gap:2px}}

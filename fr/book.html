@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Réservez | OPTZA Group</title>
+<meta name="description" content="Demandez de la pizza pour une école, un bureau, une collecte de fonds ou un événement.">
+<link rel="alternate" hreflang="en" href="../book.html">
+<link rel="icon" href="../img/favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="../img/dominos.svg" alt="Domino's"><span>OPTZA Group</span></a>
+  <nav><a href="index.html">Accueil</a><a href="careers.html">Carrières</a><a href="locations.html">Succursales</a><a href="fundraising.html">Financement</a><a href="events.html">Événements</a><a href="book.html" aria-current="page">Réservez</a><a class="lang" href="../book.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<main>
+<section class="hero small-hero">
+  <h1>Réservez-nous</h1>
+  <p>Dîners à l'école, commandes de bureau, collectes de fonds et événements.</p>
+</section>
+<form class="card form" data-kind="book">
+<label><span>Votre nom</span><input type="text" name="name" maxlength="200" required ></label><label><span>Organisme ou école <em>(facultatif)</em></span><input type="text" name="organization" maxlength="200" ></label><label><span>Courriel</span><input type="email" name="email" maxlength="200" required ></label><label><span>Téléphone</span><input type="tel" name="phone" maxlength="200" required ></label><label><span>C'est pour quoi?</span><select name="type" required><option value="">Choisissez</option><option value="School lunches">Dîners à l'école</option><option value="Large or catering order">Grosse commande ou traiteur</option><option value="Fundraiser">Collecte de fonds</option><option value="Community event or sponsorship">Événement communautaire ou commandite</option><option value="Something else">Autre</option></select></label><label><span>Date <em>(facultatif)</em></span><input type="date" name="date" maxlength="200" ></label><label><span>Combien de personnes? <em>(facultatif)</em></span><input type="number" name="people" maxlength="200" min="1"></label><label><span>Succursale la plus proche <em>(facultatif)</em></span><select name="store"><option value="">Choisissez</option><option value="Bank Street (464 Bank St)">Bank Street (464 Bank St)</option><option value="Wellington West (1096 Wellington St W)">Wellington West (1096 Wellington St W)</option><option value="Carling (3059 Carling Ave)">Carling (3059 Carling Ave)</option><option value="Aylmer (200 rue Principale)">Aylmer (200 rue Principale)</option><option value="Not sure">Je ne sais pas</option></select></label><label><span>Détails</span><textarea name="message" rows="4" maxlength="3000" required></textarea></label>
+<label class="hp" aria-hidden="true">Laissez ce champ vide<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+<p class="small">Il s’agit d’une demande, pas d’une réservation confirmée. Nous vous répondrons.</p>
+<button class="btn" type="submit">Envoyer la demande</button>
+<p class="status" role="status"></p>
+</form>
+</main>
+<footer>
+  <img src="../img/dominos-on-blue.svg" alt="Domino's">
+  <p><b>OPTZA Group</b> · Franchisé Domino's à Ottawa et à Gatineau</p>
+  <p><a href="index.html#contact">Nous joindre</a> · <a href="careers.html">Carrières</a> · <a href="fundraising.html">Collectes de fonds</a> · <a href="https://www.dominos.ca/fr" rel="noopener">Commandez à dominos.ca</a></p>
+  <p class="small">OPTZA Group est un franchisé détenu et exploité de façon indépendante. Domino's et ses marques appartiennent à leur propriétaire.</p>
+</footer>
+<script src="../config.js"></script>
+<script src="../forms.js"></script>
+</body>
+</html>
